@@ -67,3 +67,7 @@ similarity = builder.compare_similarity_by_hash(hash1, hash2)
 # return => 同上
 ```
 
+## 许可证
+
+本项目采用 MITNC-1.0（MIT + NO CLAUDE）许可证，详见 [LICENSE](LICENSE)。
+
